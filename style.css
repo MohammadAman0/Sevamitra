@@ -1498,3 +1498,58 @@ footer {
         font-size: 10px;
     }
 }
+
+/* MOBILE ORIGINAL SIZE FIX */
+
+@media (max-width: 768px) {
+
+    .brand-logo {
+        width: 165px;
+    }
+
+    header {
+        padding: 22px 5%;
+        gap: 15px;
+    }
+
+    header > p {
+        font-size: 16px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    nav {
+        gap: 15px 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+    }
+
+    .hero-content p {
+        font-size: 19px;
+    }
+
+    .join-sevamitra h2 {
+        font-size: 28px;
+    }
+
+    button {
+        font-size: 17px;
+        padding: 15px 28px;
+    }
+
+    .service-content h3 {
+        font-size: 22px;
+    }
+
+    .service-content p {
+        font-size: 17px;
+    }
+
+    .call-btn {
+        font-size: 15px;
+    }
+}
