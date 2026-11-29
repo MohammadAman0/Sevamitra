@@ -178,14 +178,14 @@ h2 {
 #services { 
     background: #ffffff; 
 } 
-
-.services-container { 
-    max-width: 1200px; 
-    margin: 35px auto 0; 
-    display: grid; 
-    grid-template-columns: repeat(3, 1fr); 
-    gap: 25px; 
-} 
+.services-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
 
 .service-card { 
     background: #ffffff; 
