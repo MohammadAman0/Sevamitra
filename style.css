@@ -1436,4 +1436,67 @@ footer {
     background: #087b73;
     color: #ffffff;
 }
-<link rel="stylesheet" href="style.css?v=15">
+/* SEVAMITRA FINAL FOOTER */
+
+.sm-footer {
+    background: #06283d;
+    color: #ffffff;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.sm-footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.sm-footer .sm-footer-links a,
+.sm-footer .sm-footer-links a:visited {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 14px;
+}
+
+.sm-footer .sm-footer-links a:hover {
+    color: #35d6cf !important;
+}
+
+.sm-footer-links span {
+    color: #91b4c0;
+}
+
+.sm-footer-divider {
+    width: 85%;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 15px auto;
+}
+
+.sm-copyright {
+    color: #d8edf2;
+    font-size: 13px;
+}
+
+.sm-footer-tagline {
+    color: #b5d1d9;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+
+    .sm-footer-links {
+        gap: 5px;
+    }
+
+    .sm-footer .sm-footer-links a {
+        font-size: 11px;
+    }
+
+    .sm-footer-links span {
+        font-size: 10px;
+    }
+}
