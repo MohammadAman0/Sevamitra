@@ -3,26 +3,27 @@
 <html lang="en">
 
 <head>
+
 <!-- Google Analytics START -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9ZJL437G5V"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-9ZJL437G5V');
 </script>
 <!-- Google Analytics END -->
-<meta charset="UTF-8">
 
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Book a Service - SevaMitra</title>
+<title>Book a Service in Betul - SevaMitra</title>
 
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="booking.css">
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="shortcut icon" type="image/png" href="/images/favicon.png">
+
 </head>
 
 <body>
@@ -32,13 +33,9 @@
 <h1>SevaMitra</h1>
 
 <nav>
-
 <a href="index.html">Home</a>
-
 <a href="index.html#services">Services</a>
-
 <a href="booking.html">Book a Service</a>
-
 </nav>
 
 </header>
@@ -49,15 +46,40 @@
 
 <h2>Book a Service</h2>
 
+<!-- SERVICE AREA NOTICE -->
+
+<div style="
+background:#e8f5e9;
+padding:15px;
+border-radius:8px;
+border-left:4px solid #087b73;
+margin:15px 0;
+color:#087b73;
+">
+
+<strong>📍 Available in Betul City Only</strong>
+
+<p style="margin:5px 0;">
+Currently, SevaMitra services are available only in Betul City and selected nearby areas, Madhya Pradesh.
+</p>
+
+<p style="margin:5px 0;">
+वर्तमान में हमारी सेवाएं केवल बैतूल शहर एवं चुनिंदा आसपास के क्षेत्रों में उपलब्ध हैं।
+</p>
+
+</div>
+
 <p>
 Tell us what work you need. Our team will contact you and arrange a suitable service professional.
 </p>
 
 <form>
 
+<!-- CUSTOMER NAME -->
+
 <div>
 
-<label>Your Name</label><br>
+<label>Your Name *</label><br>
 
 <input
 type="text"
@@ -70,14 +92,19 @@ required
 
 <br>
 
+<!-- MOBILE NUMBER -->
+
 <div>
 
-<label>Mobile Number</label><br>
+<label>Mobile Number *</label><br>
 
 <input
 type="tel"
 name="mobile"
-placeholder="Enter mobile number"
+inputmode="numeric"
+maxlength="10"
+pattern="[6-9][0-9]{9}"
+placeholder="Enter 10-digit mobile number"
 required
 >
 
@@ -85,30 +112,31 @@ required
 
 <br>
 
+<!-- SERVICE SELECTION -->
+
 <div>
 
-<label>Select Service</label><br>
+<label>Select Service *</label><br>
 
 <select name="service" required>
 
 <option value="">Select a service</option>
-
 <option>Plumber</option>
-
 <option>Electrician</option>
-
 <option>Carpenter</option>
-
 <option>Home Cleaning</option>
-
 <option>Bathroom Cleaning</option>
-
 <option>Laundry</option>
-
 <option>AC Repair</option>
-
+<option>Geyser Repair &amp; Service</option>
+<option>RO Repair &amp; Service</option>
+<option>Refrigerator Repair</option>
+<option>Washing Machine Repair</option>
 <option>Appliance Repair</option>
-
+<option>Solar Installation &amp; Service</option>
+<option>Mobile Repair</option>
+<option>Car &amp; Bike Wash</option>
+<option>Online Services</option>
 <option>Other Home Service</option>
 
 </select>
@@ -117,41 +145,118 @@ required
 
 <br>
 
+<!-- WORK DESCRIPTION -->
+
 <div>
 
-<label>Describe Your Work</label><br>
+<label>Describe Your Work *</label><br>
 
 <textarea
 name="description"
 rows="5"
-placeholder="Example: Tap is leaking..."
+placeholder="Example: Geyser is not working..."
 required
->
-</textarea>
+></textarea>
 
 </div>
 
 <br>
 
+<!-- SERVICE LOCATION -->
+
 <div>
 
-<label>Service Address</label><br>
+<label>Select Service Area *</label><br>
+
+<select
+name="service_area"
+id="serviceArea"
+required
+>
+
+<option value="">Select your location</option>
+
+<option>Betul Ganj</option>
+<option>Kothi Bazar</option>
+<option>Tikari</option>
+<option>Kalapatha</option>
+<option>Chakkar Road</option>
+<option>Murgi Chowk</option>
+<option>Sadar</option>
+<option>Genda Chowk</option>
+<option>Badora</option>
+<option>Khanjanpur</option>
+<option>Hamlapur</option>
+<option>Kosmi</option>
+<option>Civil Lines</option>
+<option>Vikas Nagar</option>
+<option>Ram Nagar</option>
+<option>Baggu Dhana</option>
+<option>Chunni Dhana</option>
+<option>Kattal Dhana</option>
+<option>Shankar Nagar</option>
+<option>Manas Nagar</option>
+<option>Arjun Nagar</option>
+<option>Sanjay Colony</option>
+<option>Housing Board Colony</option>
+<option>Railway Colony</option>
+<option>Itarsi Road</option>
+<option>Nagpur Naka</option>
+<option>Sonaghati</option>
+<option>Krishna Pura</option>
+<option>Indira Colony</option>
+<option>Vivekanand Nagar</option>
+<option>Other Area in Betul City</option>
+
+</select>
+
+</div>
+
+<br>
+
+<!-- PIN CODE -->
+
+<div>
+
+<label>PIN Code *</label><br>
+
+<input
+type="text"
+name="pincode"
+id="pincode"
+inputmode="numeric"
+maxlength="6"
+pattern="[0-9]{6}"
+placeholder="Enter 6-digit PIN code"
+required
+>
+
+</div>
+
+<br>
+
+<!-- COMPLETE ADDRESS -->
+
+<div>
+
+<label>Complete Service Address *</label><br>
 
 <textarea
 name="address"
 rows="4"
-placeholder="Enter your complete address"
+placeholder="Enter house number, colony, street and nearby landmark"
 required
->
-</textarea>
+></textarea>
 
 </div>
 
 <br>
 
+<!-- DATE AND TIME -->
+
 <div>
 
-<label>Preferred Date & Time</label><br>
+<label>Preferred Date &amp; Time *</label><br>
 
 <input
 type="datetime-local"
@@ -163,6 +268,8 @@ required
 
 <br>
 
+<!-- WORK DURATION -->
+
 <div>
 
 <label>Approximate Duration</label><br>
@@ -170,13 +277,9 @@ required
 <select name="duration">
 
 <option>Not sure</option>
-
 <option>Less than 1 hour</option>
-
 <option>1–2 hours</option>
-
 <option>2–4 hours</option>
-
 <option>More than 4 hours</option>
 
 </select>
@@ -184,6 +287,8 @@ required
 </div>
 
 <br>
+
+<!-- EXPECTED BUDGET -->
 
 <div>
 
@@ -200,6 +305,8 @@ placeholder="Enter your expected budget"
 
 <br>
 
+<!-- PHOTO UPLOAD -->
+
 <div>
 
 <label>Upload Problem Photo (Optional)</label><br>
@@ -211,31 +318,57 @@ accept="image/*"
 >
 
 </div>
-<div style="margin: 20px 0; font-size: 14px; line-height: 1.6;">
 
-    <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer;">
+<!-- TERMS AND CONDITIONS -->
 
-        <input type="checkbox"
-               id="customerTerms"
-               name="termsAccepted"
-               value="yes"
-               required
-               style="width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px;">
+<div style="margin:20px 0;
+font-size:14px;
+line-height:1.6;">
 
-        <span>
-            I have read and agree to SevaMitra's
-            <a href="terms.html"
-               target="_blank"
-               rel="noopener noreferrer"
-               style="color: #087b73; font-weight: bold;">
-                Terms & Conditions
-            </a>.
-        </span>
+<label style="
+display:flex;
+align-items:flex-start;
+gap:10px;
+cursor:pointer;
+">
 
-    </label>
+<input
+type="checkbox"
+id="customerTerms"
+name="termsAccepted"
+value="yes"
+required
+style="
+width:18px;
+height:18px;
+flex-shrink:0;
+margin-top:3px;
+">
+
+<span>
+
+I have read and agree to SevaMitra's
+
+<a
+href="terms.html"
+target="_blank"
+rel="noopener noreferrer"
+style="color:#087b73;font-weight:bold;"
+>
+
+Terms &amp; Conditions
+
+</a>.
+
+</span>
+
+</label>
 
 </div>
+
 <br>
+
+<!-- SUBMIT BUTTON -->
 
 <button type="submit">
 Submit Booking
@@ -255,11 +388,11 @@ Submit Booking
 
 </footer>
 
-<script
-type="module"
-src="booking.js"
-></script>
+<!-- EMAILJS -->
+
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- BOOKING JAVASCRIPT -->
 
 <script type="module" src="booking.js"></script>
 
